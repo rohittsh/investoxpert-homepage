@@ -6,10 +6,10 @@ export default function Hero() {
   return (
     <section className="hero">
       <div className="container">
-        <p className="hero__eyebrow">Trusted by 10,000+ property buyers</p>
+        <p className="hero__eyebrow">Property options across leading Indian cities</p>
         <h1 className="hero__title">India’s</h1>
         <p className="hero__highlight">
-          <span>#1</span> Real Estate Partner
+          <span>Real Estate</span> Partner
         </p>
         <p className="hero__text">
           We don’t just help you find a property. From identifying high-potential

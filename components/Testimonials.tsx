@@ -1,21 +1,21 @@
-const testimonials = [
+const benefits = [
   {
-    quote: "InvestoXpert made investing feel simple. My advisor explained every decision clearly.",
-    name: "Priya Sharma",
-    role: "Software Engineer",
-    initials: "PS",
+    quote: "Clear property comparisons help you evaluate location, layout, and budget before a visit.",
+    name: "Better discovery",
+    role: "Curated property choices",
+    initials: "01",
   },
   {
-    quote: "The retirement plan they built for me is exactly what I needed. Highly recommended.",
-    name: "Rahul Mehta",
-    role: "Small Business Owner",
-    initials: "RM",
+    quote: "A focused consultation helps turn your requirements into a practical shortlist.",
+    name: "Expert guidance",
+    role: "Personalized next steps",
+    initials: "02",
   },
   {
-    quote: "Transparent fees and great support. I finally feel in control of my money.",
-    name: "Ananya Iyer",
-    role: "Doctor",
-    initials: "AI",
+    quote: "Understand key costs, possession timelines, and project features before you decide.",
+    name: "Informed decisions",
+    role: "Transparent comparison",
+    initials: "03",
   },
 ];
 
@@ -24,12 +24,12 @@ export default function Testimonials() {
     <section id="testimonials" className="section">
       <div className="container">
         <div className="section-header">
-          <span className="eyebrow">Testimonials</span>
-          <h2 className="section-title">Loved by investors like you</h2>
+          <span className="eyebrow">Why InvestoXpert</span>
+          <h2 className="section-title">Property search made clearer</h2>
         </div>
 
         <div className="grid-3">
-          {testimonials.map((t) => (
+          {benefits.map((t) => (
             <figure className="card" key={t.name}>
               <blockquote className="quote">“{t.quote}”</blockquote>
               <figcaption className="author">

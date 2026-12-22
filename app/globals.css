@@ -415,7 +415,48 @@ button {
 .project__image {
   position: relative;
   aspect-ratio: 4 / 3;
-  background: linear-gradient(135deg, #4a5568, #1a202c);
+  overflow: hidden;
+  background:
+    linear-gradient(135deg, rgba(255,255,255,.12), transparent 45%),
+    linear-gradient(160deg, #7f8fa3, #263448);
+}
+
+.project__image::before,
+.project__image::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+}
+
+.project__image::before {
+  left: 12%;
+  width: 54%;
+  height: 72%;
+  background:
+    repeating-linear-gradient(90deg, rgba(255,255,255,.68) 0 7px, transparent 7px 16px),
+    linear-gradient(135deg, #f2f5f7, #aeb8c2);
+  clip-path: polygon(0 18%, 100% 0, 100% 100%, 0 100%);
+  box-shadow: 16px 0 30px rgba(0, 0, 0, .12);
+}
+
+.project__image::after {
+  right: 8%;
+  width: 28%;
+  height: 48%;
+  background: repeating-linear-gradient(90deg, #dde3e8 0 9px, #778391 9px 12px);
+  clip-path: polygon(18% 12%, 82% 12%, 100% 100%, 0 100%);
+}
+
+.project__image--green {
+  background: linear-gradient(155deg, #dcebd5 0 58%, #728c69 58%);
+}
+
+.project__image--sky {
+  background: linear-gradient(155deg, #cfe7ef 0 58%, #718895 58%);
+}
+
+.project__image--sunset {
+  background: linear-gradient(155deg, #f2ddd1 0 58%, #a77d72 58%);
 }
 
 .project__badge {

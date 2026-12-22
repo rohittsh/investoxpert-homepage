@@ -1,10 +1,10 @@
 const filters = ["Newest", "Highest ROI", "Luxury", "Ready To Move", "Under construction"];
 
 const projects = [
-  { name: "Lodha Bellevue", location: "Sector 54, Gurugram", price: "₹ 2.4 Cr onwards", badge: "Luxury" },
-  { name: "DLF The Crest", location: "Sector 54, Gurugram", price: "₹ 3.1 Cr onwards", badge: "New Launch" },
-  { name: "Emaar Gurgaon Greens", location: "Sector 102, Gurugram", price: "₹ 1.8 Cr onwards", badge: "Premium" },
-  { name: "Sobha City", location: "Sector 108, Gurugram", price: "₹ 2.9 Cr onwards", badge: "High ROI" },
+  { name: "The Grand Boulevard", location: "Golf Course Road, Gurugram", price: "From ₹ 2.4 Cr", badge: "Luxury", theme: "dusk" },
+  { name: "Central Green Residences", location: "Sector 54, Gurugram", price: "From ₹ 1.8 Cr", badge: "New Launch", theme: "green" },
+  { name: "Skyline One", location: "Dwarka Expressway, Gurugram", price: "From ₹ 1.2 Cr", badge: "Premium", theme: "sky" },
+  { name: "Palm Court", location: "Sector 102, Gurugram", price: "From ₹ 95 L", badge: "High ROI", theme: "sunset" },
 ];
 
 export default function FeaturedProjects() {
@@ -13,9 +13,9 @@ export default function FeaturedProjects() {
       <div className="container">
         <div className="featured-head">
           <div>
-            <span className="eyebrow">Feature Projects</span>
+            <span className="eyebrow">Featured Projects</span>
             <h2 className="section-title">Featured Projects in Gurgaon</h2>
-            <p className="section-subtitle">Curated opportunities matching your search.</p>
+            <p className="section-subtitle">Explore selected properties across Gurugram. Pricing shown is indicative.</p>
           </div>
 
           <div className="filters">
@@ -31,7 +31,7 @@ export default function FeaturedProjects() {
         <div className="grid-4">
           {projects.map((p) => (
             <article className="project" key={p.name}>
-              <div className="project__image">
+              <div className={`project__image project__image--${p.theme}`}>
                 <span className="project__badge">{p.badge}</span>
               </div>
               <div className="project__body">
