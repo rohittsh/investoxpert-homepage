@@ -43,8 +43,3 @@ components/
 
 **Styling.** Colors, radii, and spacing are CSS variables on `:root`, so the design system can be adjusted from one place.
 
-## Notes
-
-- Built from the InvestoXpert Figma file: dark hero with search panel, developer strip, featured projects grid, and consultation banner. Typeface: Poppins; primary color: red.
-- Figma blocks automated access, so exact values (hex colors, sizes) were estimated from screenshots. Refine them in `app/globals.css`, where the design tokens live in `:root`.
-- Developer names, project cards, and testimonials use placeholder content. Replace the hero photo and developer logos with exported assets from Figma.
